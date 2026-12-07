@@ -1,0 +1,7 @@
+﻿.site-header { height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(24px, calc((100vw - 1080px) / 2)); border-bottom: 1px solid #e9ece6; background: #fbfcf9; }
+.brand { display: flex; align-items: center; gap: 9px; color: #34493a; font: 700 17px 'Playfair Display', Georgia, serif; text-decoration: none; }
+.brand-mark { display: grid; width: 27px; height: 27px; place-items: center; border-radius: 8px; background: #496c50; color: white; font: 700 19px 'Playfair Display', Georgia, serif; }
+.brand-period { color: #88a47e; }
+.header-caption { color: #9aa398; font-size: 9px; font-weight: 700; letter-spacing: 1.5px; }
+.site-footer { display: flex; justify-content: space-between; padding: 20px max(24px, calc((100vw - 1080px) / 2)); color: #9ba39a; font-size: 10px; }
+@media (max-width: 600px) { .site-header { height: 56px; padding: 0 18px; } .site-footer { padding: 18px; } .site-footer span:last-child { text-align: right; } }
